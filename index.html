@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smart To-Do Board</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🚀TO-DO List </h1>
+
+<!-- ADD TASK -->
+<div class="task-form">
+
+<input id="taskInput" placeholder="Enter task">
+
+<input type="date" id="dateInput">
+
+<select id="priorityInput">
+<option value="high">High</option>
+<option value="medium">Medium</option>
+<option value="low">Low</option>
+</select>
+
+<button onclick="addTask()">Add Task</button>
+
+</div>
+
+<!-- BOARD -->
+<div class="board">
+
+<div class="column">
+<h2>📋 To-Do</h2>
+<div id="todo"></div>
+</div>
+
+<div class="column">
+<h2>⚙ Progress</h2>
+<div id="progress"></div>
+</div>
+
+<div class="column">
+<h2>✅ Done</h2>
+<div id="done"></div>
+</div>
+
+</div>
+<div id="popup" class="popup hidden">
+    <div class="popup-content">
+        <p id="popupMessage"></p>
+        <button onclick="closePopup()">OK</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
